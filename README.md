@@ -1,6 +1,11 @@
+# Hi, I'm Arslan 👋
 
-### Hi, I am [Arslan Mushtaq]([arslanark@gmail.com](http://arslanmushtaq.com)) aka ARK
+Principal Mobile Engineer | React Native · Node.js · Web Architecture
 
-I'm Arslan Mushtaq, a tech professional with 8+ years of experience, spanning MedTech, FinTech, and EduTech. Skilled in React Native, Next.js, Node.js, and Agile methodologies, I've led projects from concept to delivery, integrating CI/CD practices for efficient development.  My expertise includes building scalable applications, managing databases, and fostering collaborative, agile environments for successful project execution.
+- 🔭 Currently building [PulseBoard](https://pulseboard-omega-ruddy.vercel.app/) and writing at [devnur.com](https://devnur.com)
+- 🌍 Open to remote senior/principal roles
+- 🎤 Speaker — Google I/O Extended
+- 💼 Portfolio: [arslanmushtaq.com](https://arslanmushtaq.com)
 
-[Twitter](https://www.twitter.com/mrarslanark) | [LinkedIn](https://linkedin.com/in/mrarslanark) | [Facebook](https://www.facebook.com/devmrark)
+## Tech Stack
+React Native · React.js · Next.js · Node.js · Express · Fastify · TypeScript · REST APIs
